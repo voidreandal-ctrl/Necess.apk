@@ -77,7 +77,7 @@ export default function SplashScreen() {
     >
       <View style={styles.centerArea}>
         <Animated.View style={logoStyle}>
-          <NecessLogo width={220} height={170} color={LOGO_COLOR} />
+          <NecessLogo width={172} height={132} color={LOGO_COLOR} />
         </Animated.View>
       </View>
     </Animated.View>
